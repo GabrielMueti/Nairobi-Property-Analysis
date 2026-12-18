@@ -1,0 +1,7 @@
+question,test,n,statistic,df,p_raw,effect,effect_ci_95,p_holm,decision_at_0_05
+Apartment vs townhouse price,Welch t-test on log price,157.0,-17.531193672317038,108.13655930415393,2.1926602798082855e-33,Geometric-mean ratio (apartment/townhouse)=0.136; Hedges g=-2.993,"Ratio [0.108, 0.170]; g [-3.681, -2.471]",8.770641119233142e-33,Reject H0
+Prices across six neighborhoods,Welch one-way ANOVA on log price,132.0,41.30664767615443,"(5, 53.84)",3.021754144487221e-17,Eta-squared=0.460,"Eta-squared [0.356, 0.612]",9.065262433461663e-17,Reject H0
+bedrooms and asking price,Spearman correlation,157.0,0.887949059264981,,3.766122772057803e-54,Spearman rho=0.888,"[0.849, 0.916]",2.259673663234682e-53,Reject H0
+bathrooms and asking price,Spearman correlation,155.0,0.8109540518048352,,1.930920202574947e-37,Spearman rho=0.811,"[0.755, 0.854]",9.654601012874734e-37,Reject H0
+house_size_m2 and asking price,Spearman correlation,85.0,0.5610308519854078,,2.339869027244172e-08,Spearman rho=0.561,"[0.363, 0.735]",4.679738054488344e-08,Reject H0
+land_size_acres and asking price,Spearman correlation,48.0,0.375193212806456,,0.008597567628524877,Spearman rho=0.375,"[0.097, 0.608]",0.008597567628524877,Reject H0

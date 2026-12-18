@@ -1,0 +1,27 @@
+[project]
+name = "nairobi-house-prices-analysis"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "GabrielMueti", email = "gabrielmbuva@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=6.25",
+    "matplotlib>=3.8",
+    "numpy>=1.26",
+    "notebook>=7.0",
+    "pandas>=2.0",
+    "scikit-learn>=1.4",
+    "scipy>=1.11",
+    "seaborn>=0.13",
+    "statsmodels>=0.14",
+]
+
+[project.scripts]
+nairobi-house-prices-analysis = "nairobi_house_prices_analysis:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"

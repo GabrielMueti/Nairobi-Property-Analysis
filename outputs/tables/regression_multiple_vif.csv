@@ -1,0 +1,10 @@
+term,VIF
+Intercept,1.0
+C(property_type_clean)[T.Townhouse],3.9703948472717454
+C(Location)[T.Kileleshwa],4.312482110754719
+C(Location)[T.Kilimani],5.4461334429505595
+C(Location)[T.Lavington],3.805108710354696
+C(Location)[T.Runda],2.4243655170622045
+C(Location)[T.Westlands],4.698566852508433
+bedrooms,5.040090208250757
+bathrooms,6.588414853590169
