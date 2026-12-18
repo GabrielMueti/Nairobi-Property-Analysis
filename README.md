@@ -44,15 +44,15 @@ uv sync
 uv run jupyter notebook
 ```
 
-Run the notebooks in numeric order:
+Run the notebooks in this order:
 
-1. `01_data_inspection.ipynb`
-2. `02_data_preparation.ipynb`
-3. `03_exploratory_data_analysis.ipynb`
-4. `04_research_questions_and_hypotheses.ipynb`
-5. `05_hypothesis_testing.ipynb`
-6. `06_correlation_and_regression.ipynb`
-7. `07_predictive_modelling.ipynb`
-8. `08_business_and_investment_insights.ipynb`
+1. `data_inspection.ipynb`
+2. `data_preparation.ipynb`
+3. `exploratory_data_analysis.ipynb`
+4. `research_questions_and_hypotheses.ipynb`
+5. `hypothesis_testing.ipynb`
+6. `correlation_and_regression.ipynb`
+7. `predictive_modelling.ipynb`
+8. `business_and_investment_insights.ipynb`
 
 The price models estimate asking prices represented by this small listing sample. They are not market valuations and should not be used alone to make purchase decisions.
